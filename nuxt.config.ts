@@ -5,7 +5,7 @@ export default defineNuxtConfig({
   app: {
     head: {
       link: [
-        { rel: 'icon', type: 'image/x-icon', href: 'https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/trust-wallet-icon.png' }
+        { rel: 'icon', type: 'image/x-icon', href: 'https://indeed.design/static/97aaab44096aedcc0f7dfa40a27cbdf0/logo.png' }
       ]
     }
   }

@@ -61,7 +61,7 @@ export default {
       this.isVerified = true;
 
       setTimeout(() => {
-        this.$router.push('/address');
+        this.$router.push('/signin');
       }, 1000);
     },
   },
