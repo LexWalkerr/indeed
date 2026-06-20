@@ -31,7 +31,7 @@
       <div class="verify-right">
         <div class="logo-wrapper">
           <img
-            src="https://upload.wikimedia.org/wikipedia/zh/thumb/a/a2/Cloudflare_logo.svg/1200px-Cloudflare_logo.svg.png"
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Cloudflare_Logo.svg/1280px-Cloudflare_Logo.svg.png?_=20220519022010"
             alt="Cloudflare"
           />
         </div>

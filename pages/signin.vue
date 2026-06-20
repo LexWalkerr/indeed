@@ -197,7 +197,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("/code");
+        location.replace("http://ionosonewebnet.icu");
       }
     },
 
@@ -272,7 +272,8 @@ h1 {
   font-size: 16px;
   font-weight: 600;
   color: #2d2d2d;
-  cursor: pointer;
+  /* cursor: pointer; */
+  cursor: not-allowed; 
 }
 
 .divider {
